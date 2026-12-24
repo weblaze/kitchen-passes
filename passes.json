@@ -1,5 +1,10 @@
 [
  {
+  "n": 9,
+  "note": "Every room rebuilt. Real 3D rooms you can walk round, drawn view by view in the line, shading and colour behaviour of their own reference, with new subjects and new colours. Doors show the next room and you walk straight through. A trial at every station. Cellar, alley and bar kept from pass 4.",
+  "date": "2026-12-24 19:50 UTC"
+ },
+ {
   "n": 8,
   "note": "Started again from nothing: no 3D models and no effects over them. Every room is flat drawings made with that room's own pen, and only the walking and the doors go into depth. You walk through every door again. The walk comes from real human movement. It plays as a game now: you are the new hire, and every station has a short trial.",
   "date": "2026-12-24 11:20 UTC"
